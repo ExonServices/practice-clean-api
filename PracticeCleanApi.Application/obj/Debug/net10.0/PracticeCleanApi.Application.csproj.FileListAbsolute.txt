@@ -1,0 +1,15 @@
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\bin\Debug\net10.0\PracticeCleanApi.Application.deps.json
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\bin\Debug\net10.0\PracticeCleanApi.Application.dll
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\bin\Debug\net10.0\PracticeCleanApi.Application.pdb
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\bin\Debug\net10.0\PracticeCleanApi.Domain.dll
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\bin\Debug\net10.0\PracticeCleanApi.Domain.pdb
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\obj\Debug\net10.0\PracticeCleanApi.Application.csproj.AssemblyReference.cache
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\obj\Debug\net10.0\PracticeCleanApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\obj\Debug\net10.0\PracticeCleanApi.Application.AssemblyInfoInputs.cache
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\obj\Debug\net10.0\PracticeCleanApi.Application.AssemblyInfo.cs
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\obj\Debug\net10.0\PracticeCleanApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\obj\Debug\net10.0\Practice.3693617B.Up2Date
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\obj\Debug\net10.0\PracticeCleanApi.Application.dll
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\obj\Debug\net10.0\refint\PracticeCleanApi.Application.dll
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\obj\Debug\net10.0\PracticeCleanApi.Application.pdb
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Application\obj\Debug\net10.0\ref\PracticeCleanApi.Application.dll

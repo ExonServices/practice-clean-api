@@ -1,0 +1,17 @@
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\bin\Debug\net10.0\PracticeCleanApi.Infrastructure.deps.json
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\bin\Debug\net10.0\PracticeCleanApi.Infrastructure.dll
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\bin\Debug\net10.0\PracticeCleanApi.Infrastructure.pdb
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\bin\Debug\net10.0\PracticeCleanApi.Application.dll
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\bin\Debug\net10.0\PracticeCleanApi.Domain.dll
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\bin\Debug\net10.0\PracticeCleanApi.Application.pdb
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\bin\Debug\net10.0\PracticeCleanApi.Domain.pdb
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\obj\Debug\net10.0\PracticeCleanApi.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\obj\Debug\net10.0\PracticeCleanApi.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\obj\Debug\net10.0\PracticeCleanApi.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\obj\Debug\net10.0\PracticeCleanApi.Infrastructure.AssemblyInfo.cs
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\obj\Debug\net10.0\PracticeCleanApi.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\obj\Debug\net10.0\Practice.E68FD17E.Up2Date
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\obj\Debug\net10.0\PracticeCleanApi.Infrastructure.dll
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\obj\Debug\net10.0\refint\PracticeCleanApi.Infrastructure.dll
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\obj\Debug\net10.0\PracticeCleanApi.Infrastructure.pdb
+C:\Users\pares\OneDrive\Desktop\Exon\PracticeCleanApi.Infrastructure\obj\Debug\net10.0\ref\PracticeCleanApi.Infrastructure.dll
